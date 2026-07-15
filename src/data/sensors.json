@@ -1,0 +1,33 @@
+[
+  {
+    "id": 101,
+    "step": "sensors",
+    "category": "Sensors",
+    "title": "Wyze Sense Contact Sensor",
+    "description": "Know the moment doors or windows open.",
+    "learnMoreUrl": "",
+    "image": "/sensor1.png",
+    "originalPrice": 19.99,
+    "price": 15.99,
+    "discountPercent": 20,
+    "defaultActiveVariantId": "white",
+    "variants": [
+      { "id": "white", "name": "White", "swatch": "#FFFFFF", "image": "/sensor1.png" }
+    ]
+  },
+  {
+    "id": 102,
+    "step": "sensors",
+    "category": "Sensors",
+    "title": "Wyze Sense Hub",
+    "description": "The heart of your whole-home sensor network.",
+    "learnMoreUrl": "",
+    "image": "/sensor2.png",
+    "originalPrice": 34.99,
+    "price": 27.99,
+    "discountPercent": 20,
+    "variants": [
+      { "id": "white", "name": "White", "swatch": "#FFFFFF", "image": "/sensor2.png" }
+    ]
+  }
+]

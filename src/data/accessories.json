@@ -1,0 +1,28 @@
+[
+  {
+    "id": 201,
+    "step": "protection",
+    "category": "Accessories",
+    "title": "Wyze MicroSD Card (256GB)",
+    "description": "Local backup storage for your cameras.",
+    "learnMoreUrl": "https://jsonplaceholder.typicode.com/posts/13",
+    "image": "/product6.png",
+    "price": 20.98,
+    "defaultActiveVariantId": "256gb",
+    "variants": [
+      { "id": "256gb", "name": "256GB", "swatch": "#111827", "image": "/product6.png" },
+      { "id": "128gb", "name": "128GB", "swatch": "#6B7280", "image": "/product6.png" }
+    ]
+  },
+  {
+    "id": 202,
+    "step": "protection",
+    "category": "Accessories",
+    "title": "Wyze Window Breakage Sensor",
+    "description": "Detect glass break events instantly.",
+    "learnMoreUrl": "https://jsonplaceholder.typicode.com/posts/14",
+    "image": "/sensor1.png",
+    "price": 24.99,
+    "variants": []
+  }
+]

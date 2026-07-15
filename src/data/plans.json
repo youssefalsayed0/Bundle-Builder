@@ -1,0 +1,21 @@
+[
+  {
+    "id": "cam-unlimited",
+    "step": "plan",
+    "category": "Plan",
+    "title": "Cam Unlimited",
+    "description": "Unlimited cloud recording for all your cameras.",
+    "learnMoreUrl": "",
+    "image": "/plan.png",
+    "originalPrice": 9.99,
+    "price": 7.99,
+    "discountPercent": 20,
+    "billingPeriod": "month",
+    "features": [
+      "Unlimited cameras",
+      "14-day event history",
+      "Person & package detection",
+      "Cancel anytime"
+    ]
+  }
+]
